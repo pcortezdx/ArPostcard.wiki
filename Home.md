@@ -6,11 +6,11 @@
 
 ## ✨ Content
 
-* ### 🙆‍♀️ UX and Interactions
-* ### 🖼️ 3D Art and Design 
+* ### 🙆‍♀️ [UX and Interactions](https://github.com/pcortezdx/ArPostcard/wiki/UX-and-interactions)
+* ### 🖼️ [3D Art and Design](https://github.com/pcortezdx/ArPostcard/wiki/3d-art-and-design) 
 
-* ### 📝 Application Features
+* ### 📝 [Application Features](https://github.com/pcortezdx/ArPostcard/wiki/app-features)
 
-* ### ⚙️ Setting up the project
-* ### 👩‍💻 Learning Resources
+* ### ⚙️ [Setting up the project](https://github.com/pcortezdx/ArPostcard/wiki/Project-settings)
+* ### 👩‍💻 [Learning Resources](https://github.com/pcortezdx/ArPostcard/wiki/learning-resources)
 
