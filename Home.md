@@ -6,7 +6,7 @@
 
 ## ✨ Content
 
-* ### 🙆‍♀️ User Interaction
+* ### 🙆‍♀️ UX and Interactions
 * ### 🖼️ 3D Art and Design 
 
 * ### 📝 Application Features
