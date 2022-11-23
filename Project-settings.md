@@ -43,6 +43,7 @@ The process is explained in the Vuforia reference [Working with Device Databases
 Once the Database is ready, you need to [create a license](https://library.vuforia.com/getting-started/vuforia-license-manager).
 
 Finally, let’s add the license to the project using the Inspector window. We will use the Sample AR Scene in the project to test the configuration.
+
 In the Project window navigate to Scenes and open the **ArSampleScene**.
 
 [[images/ArSampleScene.png]]
