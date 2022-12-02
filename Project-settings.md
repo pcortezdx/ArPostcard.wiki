@@ -43,7 +43,7 @@ The process is explained in the Vuforia reference [Working with Device Databases
 Once your Marker database is ready (see step 2), you will need to download it as a package for Unity.
 The process is very easy. Login to your Vuforia account in the [Developer portal](https://developer.vuforia.com/) and go to the **Target Manager tab**. Click on the Database you want to download.
 
-[[images/VuforiaDeviceDB_01]]
+[[images/VuforiaDeviceDB_01.jpg]]
 
 In our example database, we have 5 image targets. If we would like to download all of them, we would click on the **Download Database(All)** button.
 
