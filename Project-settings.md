@@ -38,7 +38,74 @@ You can find them in **Assets > ArSample > ImageMarkerSamples**
 The process is explained in the Vuforia reference [Working with Device Databases](https://library.vuforia.com/objects/device-databases#new).
 
 
-### 3. Setup your Vuforia License in the project
+### 3. Add the Device Database to the sample scene
+
+Once your Marker database is ready (see step 2), you will need to download it as a package for Unity.
+The process is very easy. Login to your Vuforia account in the [Developer portal](https://developer.vuforia.com/) and go to the **Target Manager tab**. Click on the Database you want to download.
+
+[[images/VuforiaDeviceDB_01]]
+
+In our example database, we have 5 image targets. If we would like to download all of them, we would click on the **Download Database(All)** button.
+
+[[images/VuforiaDeviceDB_02_all.jpg]]
+
+As you notice, there are some targets where the rating (image detection and tracking rate) is none or not so good (we want 5 stars!). As a [best practice](https://library.vuforia.com/objects/best-practices-designing-and-developing-image-based-targets), it is recommended to use images that rate from 4 to 5 stars.
+
+In this project, we want to use our 5 stars markers 🤩✨! We can select the targets individually by marking the checkbox next to the icons. Notice that the Download button will change to indicate the number of markers that will be included.
+
+Let’s click on **Download Database**.
+
+[[images/VuforiaDeviceDB_02_custom.jpg]]
+
+Select **Unity** as the developer platform and click **Download**.
+
+[[images/VuforiaDeviceDB_03.jpg]]
+
+[[images/VuforiaDeviceDB_04.jpg]]
+
+You can now find the Unity package with your database ready in your downloads (or wherever you have selected to save the file).
+
+[[images/VuforiaDeviceDB_05.jpg]]
+
+Double-click the package or import it from the Unity editor selecting the menu sequence **Import > Import Package > Custom Package**.
+
+[[images/VuforiaDeviceDB_06.jpg]]
+
+Verify that all the checkboxes are marked (Otherwise, click the **All** button) and click **Import**.
+
+[[images/VuforiaDeviceDB_07.jpg]]
+
+Great! Now your marker database is available in the project! 🎉
+Let’s head to the Hierarchy window to set up the database.
+
+Select the **ImageTarget** game object and locate the **Image Target Behaviour (Script)**.
+For Type, select **From Database**.
+In Database select the name of your Vuforia Database, in this example we use **ArPostcard**.
+You can have several Databases imported into your project.
+
+[[images/VuforiaDeviceDB_08.jpg]]
+
+All the markers included in your database will be available in the Image Target dropdown menu.
+Let’s have a look!
+
+Selecting an *Image Target** from the dropdown list, will load it in the Unity Scene view.
+
++ Example 1.
+
+[[images/VuforiaDeviceDB_09.jpg]]
+
+[[images/VuforiaDeviceDB_10.jpg]]
+
+
++ Example 2.
+
+[[images/VuforiaDeviceDB_11.jpg]]
+
+[[images/VuforiaDeviceDB_12.jpg]]
+
+Great! We are almost done with the settings!
+
+### 4. Setup your Vuforia License in the project
 
 Once the Database is ready, you need to [create a license](https://library.vuforia.com/getting-started/vuforia-license-manager).
 
@@ -73,4 +140,10 @@ There are other ways to access the Engine configuration. The following document 
 You can test the ARSampleScene in Play Mode using your web camera. Make sure that the option is enabled in the Vuforia Configuration.
 
 [[images/Enable_webcam_in_PlayMode.png]]
+
+The same database configuration will apply to the AR PostCardMenu Scene.
+
+### 🎉 Congratulations!! 🎉
+
+You can now test the AR Sample Scene using your WebCam! 
 
